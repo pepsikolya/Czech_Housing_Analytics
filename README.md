@@ -41,7 +41,7 @@ This is a **single-page Power BI dashboard** built with official Czech Statistic
 ## Data Source
 
 > **ČSÚ – VDB** (Český statistický úřad · Czech Statistical Office)  
-> 📎 [csu.gov.cz]((https://csu.gov.cz/))
+> 📎 [csu.gov.cz](https://csu.gov.cz/)
 ---
 
 ## Insights You Can Explore
